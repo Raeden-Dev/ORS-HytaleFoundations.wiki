@@ -1,5 +1,4 @@
-# Commands Reference
-Below is a complete list of all commands included in ORS-HytaleFoundations, along with their required permission nodes.
+Below is a complete list of all commands included in HytaleFoundations, along with their required permission nodes.
 
 Note: All commands can be executed in-game. Arguments wrapped in < > are required, while arguments in [ ] are optional.
 
