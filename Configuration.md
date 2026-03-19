@@ -1,4 +1,4 @@
-The `config.yml` file is the control center for ORS-HytaleFoundations. It generates automatically in your `plugins/ORS-HytaleFoundations/` folder the first time you run the server.
+The `config.yml` file is the control center for HytaleFoundations. It generates automatically in your `plugins/HytaleFoundations/` folder the first time you run the server.
 
 You can edit this file using any standard text editor (like VS Code, Notepad++, or Sublime Text).
 
@@ -13,7 +13,7 @@ YAML
 ```
 
 # ========================================== #
-#   ORS-HytaleFoundations Configuration      #
+#   HytaleFoundations Configuration      #
 # ========================================== #
 
 # ------------------------------------------ #
