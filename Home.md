@@ -11,7 +11,7 @@ Wiki URL: [https://github.com/Raeden-Dev/ORS-HytaleFoundations/wiki](https://git
 
 
 ## Key Concepts
-1. [Getting Started](https://github.com/Raeden-Dev/ORS-HytaleFoundations/wiki/gettingstarted)
+1. [Getting Started](https://github.com/Raeden-Dev/ORS-HytaleFoundations/wiki/getting started)
 2. [Commands](https://github.com/Raeden-Dev/ORS-HytaleFoundations/wiki/commands)
 2. [Player Features & Interfaces]
 3. [Administrator Guide]
