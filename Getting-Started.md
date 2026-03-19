@@ -1,4 +1,3 @@
-# Getting Started
 Welcome to the ORS-HytaleFoundations wiki!
 
 Because this project functions as both a ready-to-use server plugin and a developer framework, your first steps depend on what you want to achieve. Choose your path below to get started.
