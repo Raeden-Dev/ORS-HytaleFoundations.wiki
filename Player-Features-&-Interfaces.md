@@ -1,6 +1,4 @@
-# Player Features & Interfaces
-
-ORS-HytaleFoundations goes beyond simple chat commands by utilizing a custom UI framework to provide players with interactive, visually appealing menus.
+HytaleFoundations goes beyond simple chat commands by utilizing a custom UI framework to provide players with interactive, visually appealing menus.
 
 Below is a breakdown of the core player-facing features included out-of-the-box: the Mail System and the Player Reporting system.
 
