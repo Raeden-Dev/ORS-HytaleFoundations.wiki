@@ -29,7 +29,7 @@ If you are a Hytale modder or plugin developer looking to use our Custom UI Fram
 
 2. Master the UI Framework: Read our guide on how to register, build, and render your own custom UI pages using our component system.
 
-   👉 Go to [Custom UI Framework](https://www.google.com/search?q=UI-Framework)
+   👉 Go to [Custom UI Framework](https://github.com/Raeden-Dev/ORS-HytaleFoundations/wiki#%EF%B8%8F-custom-ui-framework)
 
 3. Listen to Events: Find out how to trigger your own code when a player sends a mail message or submits a staff report.
 
