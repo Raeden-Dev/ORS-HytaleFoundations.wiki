@@ -33,5 +33,5 @@ If you are a Hytale modder or plugin developer looking to use our Custom UI Fram
 
 3. Listen to Events: Find out how to trigger your own code when a player sends a mail message or submits a staff report.
 
-   👉 Go to [Events & Hooks](https://www.google.com/search?q=Events-and-Hooks)
+   👉 Go to [Events & Hooks](https://github.com/Raeden-Dev/ORS-HytaleFoundations/wiki/Home/_edit#-events--hooks-for-developers)
 
