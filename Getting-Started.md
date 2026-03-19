@@ -8,7 +8,7 @@ If you are a server owner or admin looking to add the Mail System, Player Report
 
 1. Install the Plugin: Learn how to download the `.jar` file and get it running on your server.
 
-   👉 Go to [Installation](https://www.google.com/search?q=Installation)
+   👉 Go to [Installation](https://github.com/Raeden-Dev/ORS-HytaleFoundations/wiki#-installation)
 
 2. Configure Your Settings: Tweak the `config.yml` to set up your database, adjust inbox limits, and customize report cooldowns.
 
