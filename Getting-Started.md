@@ -25,7 +25,7 @@ If you are a Hytale modder or plugin developer looking to use our Custom UI Fram
 
 1. Add the Dependency: Learn how to add ORS-HytaleFoundations to your pom.xml or build.gradle file so you can access the API.
 
-   👉 Go to [Developer Setup & API](https://www.google.com/search?q=Developer-API)
+   👉 Go to [Developer Setup & API](https://github.com/Raeden-Dev/ORS-HytaleFoundations/wiki#%EF%B8%8F-developer-friendly-api)
 
 2. Master the UI Framework: Read our guide on how to register, build, and render your own custom UI pages using our component system.
 
