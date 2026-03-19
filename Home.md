@@ -1,7 +1,7 @@
-# ORS-HytaleFoundations
+#HytaleFoundations
 
-Welcome to the official wiki for ORS-HytaleFoundations, which is a core utility plugin and custom UI framework designed to power essential features on  Hytale server.
-Built with both server administrators and developers in mind, this plugin provides out-of-the-box, ready-to-use systems while simultaneously acting as a robust foundation for other plugins to build upon. Instead of starting from scratch, ORS-HytaleFoundations handles the heavy lifting for common server needs and custom user interfaces.
+Welcome to the official wiki for HytaleFoundations, which is a core utility plugin and custom UI framework designed to power essential features on  Hytale server.
+Built with both server administrators and developers in mind, this plugin provides out-of-the-box, ready-to-use systems while simultaneously acting as a robust foundation for other plugins to build upon. Instead of starting from scratch, HytaleFoundations handles the heavy lifting for common server needs and custom user interfaces.
 
 Author: Raeden-Dev
 
@@ -21,7 +21,8 @@ Wiki URL: [https://github.com/Raeden-Dev/ORS-HytaleFoundations/wiki](https://git
 
 
 ## Features Overview
-ORS-HytaleFoundations is more than just a drag-and-drop plugin; it is a comprehensive Java-based framework designed to enhance the player experience while giving developers the tools they need to build custom interfaces rapidly.
+
+HytaleFoundations is more than just a drag-and-drop plugin; it is a comprehensive Java-based framework designed to enhance the player experience while giving developers the tools they need to build custom interfaces rapidly.
 
 
 ### 🖥️ Custom UI Framework
@@ -55,7 +56,7 @@ Give your moderation team the tools they need to keep your server safe with a st
 
 
 ### 🛠️ Developer-Friendly API
-Built by a developer, for developers. ORS-HytaleFoundations exposes a clean API so you can leverage its systems in your own plugins.
+Built by a developer, for developers. HytaleFoundations exposes a clean API so you can leverage its systems in your own plugins.
 
 1. Easy Integration: Hook into the UI framework to register and display your own custom pages alongside the built-in ones.
 
@@ -74,7 +75,7 @@ For server owners who just want the features without writing any code, everythin
 
 ### ⚡ Events & Hooks (For Developers)
 
-**ORS-HytaleFoundations** is built to be highly extensible. If you are developing your own Hytale plugins, you can easily tap into our custom event system to listen for actions and trigger your own code.
+**HytaleFoundations** is built to be highly extensible. If you are developing your own Hytale plugins, you can easily tap into our custom event system to listen for actions and trigger your own code.
 
 Whether you want to log data to an external web server, give players rewards for using the UI, or intercept messages, the API has you covered.
 
@@ -96,11 +97,11 @@ Example Events Available:
 
 4. Start the Server: Boot up your server. The plugin will automatically load, generate its necessary storage folders, and create the default `config.yml` file.
 
-Verify: Check your server console for the startup message confirming that ORS-HytaleFoundations and its UI frameworks have successfully initialized.
+Verify: Check your server console for the startup message confirming that HytaleFoundations and its UI frameworks have successfully initialized.
 
 
 ### ⚙️ Configuration
-Once the plugin has run for the first time, you will find a `config.yml` file located in `plugins/ORS-HytaleFoundations/`. You can edit this file using any standard text editor (like VS Code or Notepad++) to tweak the plugin's behavior.
+Once the plugin has run for the first time, you will find a `config.yml` file located in `plugins/HytaleFoundations/`. You can edit this file using any standard text editor (like VS Code or Notepad++) to tweak the plugin's behavior.
 Configuration Breakdown
 
 1. Database Settings: By default, the plugin uses SQLite, which requires zero setup and stores data securely in the plugin's folder. If you are running a large network and want to sync data across servers, switch the `type` to `mysql` and fill in your database credentials.
@@ -114,7 +115,7 @@ Note: After making any changes to the `config.yml` file, you must either restart
 
 ### 📋 Requirements
 
-To run or develop with ORS-HytaleFoundations, you will need:
+To run or develop with HytaleFoundations, you will need:
 
 1. Java 17 or higher.
 
