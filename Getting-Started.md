@@ -3,8 +3,7 @@ Welcome to the ORS-HytaleFoundations wiki!
 
 Because this project functions as both a ready-to-use server plugin and a developer framework, your first steps depend on what you want to achieve. Choose your path below to get started.
 
-## For Server Administrators
-
+## 👑 For Server Administrators
 If you are a server owner or admin looking to add the Mail System, Player Reporting, and custom UIs to your server, follow these steps:
 
 1. Install the Plugin: Learn how to download the `.jar` file and get it running on your server.
@@ -20,12 +19,13 @@ If you are a server owner or admin looking to add the Mail System, Player Report
    👉 Go to [Commands Reference](https://www.github.com/Raeden-Dev/ORS-HytaleFoundations/wiki/commands)
 
 
-💻 For Java Developers
+## 💻 **For Java Developers**
+
 If you are a Hytale modder or plugin developer looking to use our Custom UI Framework or hook into the mail/report events, start here:
 
 1. Add the Dependency: Learn how to add ORS-HytaleFoundations to your pom.xml or build.gradle file so you can access the API.
 
-  👉 Go to [Developer Setup & API](https://www.google.com/search?q=Developer-API)
+   👉 Go to [Developer Setup & API](https://www.google.com/search?q=Developer-API)
 
 2. Master the UI Framework: Read our guide on how to register, build, and render your own custom UI pages using our component system.
 
