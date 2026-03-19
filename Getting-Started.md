@@ -12,7 +12,7 @@ If you are a server owner or admin looking to add the Mail System, Player Report
 
 2. Configure Your Settings: Tweak the `config.yml` to set up your database, adjust inbox limits, and customize report cooldowns.
 
-   👉 Go to [Configuration](https://github.com/Raeden-Dev/ORS-HytaleFoundations/wiki#%EF%B8%8F-configuration)
+   👉 Go to [Configuration](https://github.com/Raeden-Dev/ORS-HytaleFoundations/wiki/Configuration)
 
 3. Set Up Permissions: View the full list of commands and the permission nodes you need to assign to your player and staff ranks.
 
