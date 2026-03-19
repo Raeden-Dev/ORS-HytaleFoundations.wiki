@@ -70,6 +70,21 @@ For server owners who just want the features without writing any code, everythin
 2. Granular Permissions: Total control over who can send mail, submit reports, and access staff-only commands using a standard permission node system.
 
 
+### ⚡ Events & Hooks (For Developers)
+
+**ORS-HytaleFoundations** is built to be highly extensible. If you are developing your own Hytale plugins, you can easily tap into our custom event system to listen for actions and trigger your own code.
+
+Whether you want to log data to an external web server, give players rewards for using the UI, or intercept messages, the API has you covered.
+
+Example Events Available:
+
+1. `PlayerSendMailEvent`: Fired when a player successfully sends a message via the `SendMailPage`.
+
+2. `PlayerReportSubmitEvent`: Fired when a player submits a new ticket via the `PlayerReportPage`.
+
+3. `UIOpenEvent` / `UICloseEvent`: Fired when a player interacts with any custom UI rendered by the framework.
+
+
 ### 📥 Installation
 1. Download the Plugin: Navigate to the [Releases](https://www.google.com/search?q=https://github.com/Raeden-Dev/ORS-HytaleFoundations/releases) page on GitHub and download the latest version of the `.jar` file. 
 
@@ -106,18 +121,16 @@ To run or develop with ORS-HytaleFoundations, you will need:
 3. Database: SQLite (works automatically out-of-the-box) or MySQL (if you want to sync data across multiple servers).
 
 
-🤝 Support & Community
-If you run into issues, have questions, or want to suggest a new feature for the UI framework or core systems, there are several ways to get help:
+### 🤝 Support & Community
 
-1. GitHub Issues: If you have found a bug, received an error in your console, or want to request a new feature, please open a ticket on our [GitHub Issues page](https://www.google.com/search?q=https://github.com/Raeden-Dev/ORS-HytaleFoundations/issues). Be sure to include your server version, plugin version, and any relevant error logs.
+Need help or want to suggest a feature?
 
-2. Documentation: Before reaching out, please check the rest of this Wiki! The answer to most configuration and API questions can be found in the documentation.
+1. Report Bugs: Open a ticket on our [GitHub Issues page](https://www.google.com/search?q=https://github.com/Raeden-Dev/ORS-HytaleFoundations/issues). Include your server/plugin versions and any error logs.
 
-3. Community Discord: Join our Discord server (Add your Discord invite link here) to chat with other server owners and developers, get real-time help, and show off the custom UIs you've built using the framework.
+2. Get Live Help: Join our Discord server (Add your invite link here) to chat, troubleshoot, and share the custom UIs you've built.
 
-📄 License
-This project is licensed under the MIT License.
+### 📄 License
 
-This means you are free to use, modify, distribute, and even use this framework in commercial server environments, provided that the original copyright and license notice are included in any copies or substantial portions of the software.
+This project uses the MIT License.
 
-For the full legal text, please review the [`LICENSE`](https://www.google.com/search?q=%5Bhttps://github.com/Raeden-Dev/ORS-HytaleFoundations/blob/main/LICENSE%5D(https://github.com/Raeden-Dev/ORS-HytaleFoundations/blob/main/LICENSE)) file located in the root of the repository.
+You are completely free to use, modify, and distribute this plugin (even for commercial servers), as long as you keep the original copyright notice. Read the full [`LICENSE`](https://www.google.com/search?q=%5Bhttps://github.com/Raeden-Dev/ORS-HytaleFoundations/blob/main/LICENSE%5D(https://github.com/Raeden-Dev/ORS-HytaleFoundations/blob/main/LICENSE)) file for the exact details.
